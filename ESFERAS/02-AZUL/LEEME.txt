@@ -1,0 +1,20 @@
+RETRO CLIMA - Azul
+Version 2.1.0
+
+Reloj digital retro con cielo que cambia segun el clima.
+Formato .hwt HWHD07, 194x368, v2.1. Sin AOD ni animacion.
+El AOD v2.2 solo aplica a Band 8/9/10; esta esfera no lo usa.
+
+Compatible: Honor Band 6/7/8/9/10, Huawei Band 6/7/8/9/10 y
+Watch Fit mini.
+NO compatible: Honor/Huawei Band 11 (286x482), Xiaomi, Amazfit ni
+Samsung (usan otro formato).
+
+Estados: sol, nubes, lluvia, luna, luna con nubes, nieve y tormenta.
+El telefono solo envia unos pocos codigos: luna con nubes y algunos
+extras pueden no aparecer nunca en la practica. La esfera no se mueve.
+
+Instalacion: abre el .hwt con Gadgetbridge (Instalador de FW/App) y
+pulsa Instalar. Manten la band despierta y cerca.
+
+Diseno y codigo: Miguel Caballero.
