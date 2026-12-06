@@ -1,0 +1,16 @@
+CARATULA BAND 6 - Negro Diamante
+Version 2.7.0
+Estado: FINALIZADO
+
+Negro carb?n con romanos de platino; talla de diamante, anillo vivo y p?ldoras g?ticas.
+
+Formato .hwt HWHD07, 194x368, version 2.7.0. Sin AOD.
+Compatible: Honor Band 6/7/8/9/10, Huawei Band 6/7/8/9/10 y
+Watch Fit mini.
+NO compatible: Honor/Huawei Band 11 (286x482), Xiaomi, Amazfit ni
+Samsung (usan otro formato).
+
+Instalacion: abre el .hwt con Gadgetbridge (Instalador de FW/App) y
+pulsa Instalar. Manten la band despierta y cerca.
+
+Diseno y codigo: Miguel Caballero.

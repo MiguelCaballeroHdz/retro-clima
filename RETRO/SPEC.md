@@ -1,11 +1,11 @@
 # SPEC: Retro Clima
 
-Estado: **2.1.0** · 8 variantes · colección pública.
+Estado: **2.1.0** · 8 variantes · colección pública · **FINALIZADO**.
 
 La historia completa, de la Spec 0 a la versión final, está en
 [`README.md`](README.md). La tabla de archivos y hashes está en
 [`ESFERAS/INDICE.md`](ESFERAS/INDICE.md). Las condiciones de uso están en
-[`LICENCIA.md`](LICENCIA.md).
+[`LICENCIA.md`](../LICENCIA.md).
 
 ## 1. Objetivo
 

@@ -1,5 +1,6 @@
-RETRO CLIMA - LCD
+RETRO CLIMA - Azul
 Version 2.1.0
+Estado: FINALIZADO
 
 Reloj digital retro con cielo que cambia segun el clima.
 Formato .hwt HWHD07, 194x368, v2.1. Sin AOD ni animacion.

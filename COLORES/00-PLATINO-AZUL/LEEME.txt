@@ -1,0 +1,16 @@
+CARATULA BAND 6 - Platino y Azul
+Version 2.1.3
+Estado: FINALIZADO
+
+La primera esfera de la colecci?n: platino espejo, esfera azul real, n?meros romanos, agujas Dauphine y fecha marfil.
+
+Formato .hwt HWHD07, 194x368, version 2.1.3. Sin AOD.
+Compatible: Honor Band 6/7/8/9/10, Huawei Band 6/7/8/9/10 y
+Watch Fit mini.
+NO compatible: Honor/Huawei Band 11 (286x482), Xiaomi, Amazfit ni
+Samsung (usan otro formato).
+
+Instalacion: abre el .hwt con Gadgetbridge (Instalador de FW/App) y
+pulsa Instalar. Manten la band despierta y cerca.
+
+Diseno y codigo: Miguel Caballero.

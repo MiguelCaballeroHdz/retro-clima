@@ -2,6 +2,7 @@
 
 Ocho esferas listas para instalar. Todas usan el mismo formato: `.hwt`,
 pantalla `HWHD07`, 194×368 px, versión 2.1.0, sin AOD y sin animación.
+**Estado: FINALIZADO en las ocho.**
 
 ## Archivos
 
